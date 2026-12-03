@@ -1,9 +1,11 @@
-# Hi, I'm Amogelang 👋
+# Hi, I'm Amogelang (Amo) Mabonela👋
+### Aspiring AI Engineer | Python Developer | Building Intelligent Solutions
 
 - 🌍 Based in Johannesburg, South Africa  
-- 💼 Remote-ready professional in sales, customer service, and executive support  
+- 🤖 Aspiring AI Engineer passionate about Machine Learning, Python, and intelligent systems
 - 💻 Currently building Uzuri Boutique with MERN stack  
-- 🚀 Aspiring developer sharpening skills daily  
+- 🚀 Transitioning from sales and customer success into technology and AI engineering
+- 📚 Learning every day through project-based development and continuous upskilling
 
 
 <!-- Github stats from https://github.com// -->
